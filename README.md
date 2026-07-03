@@ -6,10 +6,8 @@ A modern, responsive, and elegant personal portfolio website built using **HTML,
 
 ## 🚀 Live Demo
 
-🔗 Add your deployed portfolio link here
+🔗 https://my-portfolio-amrita-singh.vercel.app/
 
-Example:
-https://your-portfolio.netlify.app/
 
 ---
 
@@ -169,7 +167,7 @@ in your browser.
 
 **Amrita Singh**
 
-📧 Email: your-email@example.com
+📧 Email: amrita98shalu@gmail.com
 
 💼 LinkedIn:
 https://www.linkedin.com/in/amrita-singh-5ba95b294?utm_source=share_via&utm_content=profile&utm_medium=member_android
